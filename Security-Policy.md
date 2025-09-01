@@ -14,7 +14,7 @@ We take the security of our EmailDuplicateCleaner project seriously. If you've d
 
 ### How to Report
 
-Please report security vulnerabilities by emailing our security team at nsfr750@yandex.com with the subject line: `[SECURITY] Vulnerability Report - [Brief Description]`
+Please report security vulnerabilities by emailing our security team at [Nsfr750](mailto:nsfr750@yandex.com) with the subject line: `[SECURITY] Vulnerability Report - [Brief Description]`
 
 **Required Information:**
 - Detailed description of the vulnerability
